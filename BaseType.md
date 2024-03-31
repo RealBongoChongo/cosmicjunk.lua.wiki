@@ -7,3 +7,5 @@ The base class for every part
 ## Methods
 
 `GetConfigurations() : Objects`
+
+`SetConfiguration(Attribute, NewValue) : void`
