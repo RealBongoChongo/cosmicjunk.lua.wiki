@@ -8,6 +8,6 @@ The base class for every triggerable part
 
 `Trigger() : void`
 
-## Methods Inherited from BaseType
+## Methods Inherited from [BaseType](https://github.com/RealBongoChongo/cosmicjunk.lua/wiki/BaseType)
 
 `GetConfigurations() : Objects`
