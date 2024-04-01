@@ -19,6 +19,8 @@ print(light:GetConfigurations())
 >>> { ["Brightness"] = 1; ["Range"] = 16; }
 ```
 
+***
+
 `SetConfiguration(Attribute, NewValue) : void`
 
 Sets a configuration for a part
