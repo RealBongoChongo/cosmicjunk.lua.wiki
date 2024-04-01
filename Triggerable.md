@@ -10,3 +10,5 @@ The base class for every triggerable part
 ## Methods
 
 `Trigger() : void`
+
+Triggers the given part
