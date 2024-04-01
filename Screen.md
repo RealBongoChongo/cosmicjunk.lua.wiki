@@ -22,6 +22,8 @@ local frame = screen:CreateGUI("Frame", {
 })
 ```
 
+***
+
 `ClearGUI() : void`
 
 Clears the screen of all objects
