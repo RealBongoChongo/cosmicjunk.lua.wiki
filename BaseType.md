@@ -6,7 +6,7 @@ The base class for every part
 
 ## Methods
 
-`GetConfigurations() : Objects`
+`GetConfigurations()` : Object
 
 Gathers the configurations for the part
 
@@ -21,7 +21,7 @@ print(light:GetConfigurations())
 
 ***
 
-`SetConfiguration(Attribute, NewValue) : void`
+`SetConfiguration(Attribute, NewValue)` : void
 
 Sets a configuration for a part
 
