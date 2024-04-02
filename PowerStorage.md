@@ -7,7 +7,7 @@ The base class for PowerCells and Batteries
 
 ## Methods
 
-`GetPower() : Object`
+`GetPower()` : Object
 
 Gathers the power stats from the part
 
