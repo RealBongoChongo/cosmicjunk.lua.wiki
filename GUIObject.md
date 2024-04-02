@@ -8,6 +8,12 @@ The base class for every GUI object made from a [Screen](https://github.com/Real
 
 ## Methods
 
+`Destroy()` : void
+
+Destroys the GUIObject
+
+***
+
 `ChangeProperties(Properties)` : void
 
 Changes the properties of a GUI object
