@@ -6,7 +6,7 @@ A screen can be a powerful part when used correctly, allowing for custom statuse
 
 ## Methods
 
-`CreateGUI(GUIName : string, Properties : Object) : GUIObject`
+`CreateGUI(GUIName : string, Properties : Object) : [GUIObject]()`
 
 Creates an element with a given gui object name and the properties of that gui object.
 
