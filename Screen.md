@@ -6,7 +6,7 @@ A screen can be a powerful part when used correctly, allowing for custom statuse
 
 ## Methods
 
-`CreateGUI(GUIName : string, Properties : Object) : [GUIObject](https://github.com/RealBongoChongo/cosmicjunk.lua/wiki/GUIObject)`
+`CreateGUI(GUIName : string, Properties : Object)` : [GUIObject](https://github.com/RealBongoChongo/cosmicjunk.lua/wiki/GUIObject)
 
 Creates an element with a given gui object name and the properties of that gui object.
 
@@ -24,6 +24,6 @@ local frame = screen:CreateGUI("Frame", {
 
 ***
 
-`ClearGUI() : void`
+`ClearGUI()` : void
 
 Clears the screen of all objects
