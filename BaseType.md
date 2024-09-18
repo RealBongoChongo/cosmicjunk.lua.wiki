@@ -4,6 +4,10 @@ The base class for every part
 
 ## Properties
 
+## Events
+
+- AttributeChanged: `(AttributeName)`
+
 ## Methods
 
 `GetConfigurations()` : Object
