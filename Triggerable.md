@@ -7,6 +7,10 @@ The base class for every triggerable part
 
 ## Properties
 
+## Events
+
+- Triggered
+
 ## Methods
 
 `Trigger()` : void
