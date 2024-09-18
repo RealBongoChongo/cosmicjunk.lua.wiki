@@ -68,5 +68,5 @@ local function OnTrigger()
     print("Detected Trigger Once")
 end
 
-local Event = TriggerWire:ConnectOnceEvent("Triggered", OnTrigger)
+local Event = TriggerWire:OnceEvent("Triggered", OnTrigger)
 ```
