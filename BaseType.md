@@ -25,6 +25,24 @@ print(light:GetConfigurations())
 
 ***
 
+`GetConfiguration(Attribute)` : any
+
+Gathers a specific configuration from a part
+
+Example from getting a configuration from a light:
+
+```lua
+local light = GetPartFromPort(1, "Light")
+
+print(light:GetConfiguration("Brightness"))
+>>> 1
+
+print(light:GetConfiguration("Owner"))
+>>> nil
+```
+
+***
+
 `SetConfiguration(Attribute, NewValue)` : void
 
 Sets a configuration for a part
