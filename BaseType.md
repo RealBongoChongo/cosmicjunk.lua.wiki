@@ -55,7 +55,7 @@ Event:Disconnect()
 
 ***
 
-`ConnectOnceEvent(EventName, Callback)` : RBXConnectionEvent
+`OnceEvent(EventName, Callback)` : RBXConnectionEvent
 
 Connects to an event that a part has and destroys after being fired once
 
