@@ -6,7 +6,7 @@ The base class for every part
 
 ## Events
 
-- AttributeChanged: `(AttributeName)`
+- AttributeChanged : `(AttributeName)`
 
 ## Methods
 
