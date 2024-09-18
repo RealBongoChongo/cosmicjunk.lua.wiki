@@ -9,7 +9,7 @@ The base class for every triggerable part
 
 ## Events
 
-- Triggered
+- Triggered: `(void)`
 
 ## Methods
 
