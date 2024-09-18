@@ -32,3 +32,41 @@ local light = GetPartFromPort(1, "Light")
 
 light:SetConfiguration("Range", 60)
 ```
+
+***
+
+`ConnectEvent(EventName, Callback)` : RBXConnectionEvent
+
+Connects to an event that a part has
+
+Example:
+
+```lua
+local TriggerWire = GetPartFromPort(1, "TriggerWire")
+
+local function OnTrigger()
+    print("Detected Trigger")
+end
+
+local Event = TriggerWire:ConnectEvent("Triggered", OnTrigger)
+
+Event:Disconnect()
+```
+
+***
+
+`ConnectOnceEvent(EventName, Callback)` : RBXConnectionEvent
+
+Connects to an event that a part has and destroys after being fired once
+
+Example:
+
+```lua
+local TriggerWire = GetPartFromPort(1, "TriggerWire")
+
+local function OnTrigger()
+    print("Detected Trigger Once")
+end
+
+local Event = TriggerWire:ConnectOnceEvent("Triggered", OnTrigger)
+```
